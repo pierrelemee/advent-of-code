@@ -1,0 +1,20 @@
+{
+  "name": "advent-of-code",
+  "private": true,
+  "packageManager": "pnpm@11.15.1",
+  "type": "module",
+  "imports": {
+    "#helper/*": "./helper/*"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "challenge": "node",
+    "typecheck": "tsc"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0"
+  }
+}
