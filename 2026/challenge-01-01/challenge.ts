@@ -14,7 +14,7 @@ function main(lines: IteratorObject<string>): void {
       .entries()
       .toArray()
       .sort(
-          ([id1, count1], [id2, count2]) => count2 - count1
+          ([_1, count1], [_2, count2]) => count2 - count1
       )
       .map(([id, count]) => id)
       .slice(0, 3)
